@@ -46,7 +46,6 @@ Then open the local address that Vite prints in the terminal.
 
 ## Folder layout
 
-```
 src/
   App.jsx
   App.css
